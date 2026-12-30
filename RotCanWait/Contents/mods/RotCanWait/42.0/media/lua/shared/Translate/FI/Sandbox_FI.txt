@@ -1,0 +1,10 @@
+Sandbox_FI = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Suojaustila",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Pois käytöstä. 2 = Ensimmäinen sadonkorjuuvaihe. 3 = Viimeinen sadonkorjuuvaihe (siemenet). Ensimmäisen vaiheen pidentäminen voi viivästyttää siementen muodostumista.",
+    Sandbox_RotCanWait_Mode_option1 = "Pois käytöstä",
+    Sandbox_RotCanWait_Mode_option2 = "Ensimmäinen sadonkorjuuvaihe",
+    Sandbox_RotCanWait_Mode_option3 = "Viimeinen sadonkorjuuvaihe (siemenet)",
+    Sandbox_RotCanWait_Days = "Vähimmäiskesto (päivää)",
+    Sandbox_RotCanWait_Days_tooltip = "Arvo 0 pitää kasvin tässä vaiheessa pysyvästi. Pidempi luonnollinen kesto säilyy.",
+}

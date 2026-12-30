@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "Protection mode",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Disabled. 2 = Protect the first harvest stage. 3 = Protect the final stage with seeds (default). Holding the first stage indefinitely can prevent seeds from forming.",
+    "Sandbox_RotCanWait_Mode_option1": "Disabled",
+    "Sandbox_RotCanWait_Mode_option2": "First harvest stage",
+    "Sandbox_RotCanWait_Mode_option3": "Final harvest stage (seeds)",
+    "Sandbox_RotCanWait_Days": "Minimum duration (days)",
+    "Sandbox_RotCanWait_Days_tooltip": "0 = indefinite. 1-365 = minimum in-game days. Switching from 0 starts a fresh period at the next check. Shortening to an overdue deadline grants 24 in-game hours."
+}

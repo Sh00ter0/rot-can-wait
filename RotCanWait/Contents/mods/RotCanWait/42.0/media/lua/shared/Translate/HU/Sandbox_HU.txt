@@ -1,0 +1,10 @@
+Sandbox_HU = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Védelmi mód",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Kikapcsolva. 2 = Első betakarítási szakasz. 3 = Utolsó betakarítási szakasz (magok). Az első szakasz meghosszabbítása késleltetheti a magképződést.",
+    Sandbox_RotCanWait_Mode_option1 = "Kikapcsolva",
+    Sandbox_RotCanWait_Mode_option2 = "Első betakarítási szakasz",
+    Sandbox_RotCanWait_Mode_option3 = "Utolsó betakarítási szakasz (magok)",
+    Sandbox_RotCanWait_Days = "Minimális időtartam (nap)",
+    Sandbox_RotCanWait_Days_tooltip = "0 esetén a növény végleg ebben a szakaszban marad. A hosszabb természetes időtartam megmarad.",
+}

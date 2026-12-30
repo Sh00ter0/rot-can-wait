@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "Režim ochrany",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Vypnuto. 2 = První fáze sklizně. 3 = Poslední fáze sklizně (semena). Prodloužení první fáze může oddálit tvorbu semen.",
+    "Sandbox_RotCanWait_Mode_option1": "Vypnuto",
+    "Sandbox_RotCanWait_Mode_option2": "První fáze sklizně",
+    "Sandbox_RotCanWait_Mode_option3": "Poslední fáze sklizně (semena)",
+    "Sandbox_RotCanWait_Days": "Minimální doba (dny)",
+    "Sandbox_RotCanWait_Days_tooltip": "Při hodnotě 0 zůstane rostlina v této fázi trvale. Delší přirozená doba se nezkracuje."
+}

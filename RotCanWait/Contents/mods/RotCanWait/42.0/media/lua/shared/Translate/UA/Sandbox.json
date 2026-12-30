@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "Режим захисту",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Вимкнено. 2 = Перший етап збору врожаю. 3 = Останній етап збору врожаю (насіння). Подовження першого етапу може затримати утворення насіння.",
+    "Sandbox_RotCanWait_Mode_option1": "Вимкнено",
+    "Sandbox_RotCanWait_Mode_option2": "Перший етап збору врожаю",
+    "Sandbox_RotCanWait_Mode_option3": "Останній етап збору врожаю (насіння)",
+    "Sandbox_RotCanWait_Days": "Мінімальна тривалість (дні)",
+    "Sandbox_RotCanWait_Days_tooltip": "За значення 0 рослина залишається на цьому етапі безстроково. Якщо природна тривалість більша, вона зберігається."
+}

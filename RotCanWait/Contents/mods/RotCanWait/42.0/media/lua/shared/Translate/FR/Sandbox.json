@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "Mode de protection",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Désactivé. 2 = Première phase de récolte. 3 = Dernière phase de récolte (graines). Prolonger la première peut retarder la production de graines.",
+    "Sandbox_RotCanWait_Mode_option1": "Désactivé",
+    "Sandbox_RotCanWait_Mode_option2": "Première phase de récolte",
+    "Sandbox_RotCanWait_Mode_option3": "Dernière phase de récolte (graines)",
+    "Sandbox_RotCanWait_Days": "Durée minimale (jours)",
+    "Sandbox_RotCanWait_Days_tooltip": "Avec 0, la plante reste indéfiniment à ce stade. Si la durée naturelle est plus longue, elle est conservée."
+}

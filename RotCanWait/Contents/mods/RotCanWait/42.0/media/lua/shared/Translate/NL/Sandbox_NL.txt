@@ -1,0 +1,10 @@
+Sandbox_NL = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Beschermingsmodus",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Uitgeschakeld. 2 = Eerste oogstfase. 3 = Laatste oogstfase (zaden). Een langere eerste fase kan de zaadvorming vertragen.",
+    Sandbox_RotCanWait_Mode_option1 = "Uitgeschakeld",
+    Sandbox_RotCanWait_Mode_option2 = "Eerste oogstfase",
+    Sandbox_RotCanWait_Mode_option3 = "Laatste oogstfase (zaden)",
+    Sandbox_RotCanWait_Days = "Minimale duur (dagen)",
+    Sandbox_RotCanWait_Days_tooltip = "Bij 0 blijft de plant voor onbepaalde tijd in deze fase. Een langere natuurlijke duur blijft behouden.",
+}

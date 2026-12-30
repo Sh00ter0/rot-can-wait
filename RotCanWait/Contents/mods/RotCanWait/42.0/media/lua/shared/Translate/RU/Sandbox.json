@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "Режим защиты",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Отключено. 2 = Первая стадия сбора урожая. 3 = Последняя стадия сбора урожая (семена). Продление первой стадии может задержать образование семян.",
+    "Sandbox_RotCanWait_Mode_option1": "Отключено",
+    "Sandbox_RotCanWait_Mode_option2": "Первая стадия сбора урожая",
+    "Sandbox_RotCanWait_Mode_option3": "Последняя стадия сбора урожая (семена)",
+    "Sandbox_RotCanWait_Days": "Минимальный срок (дни)",
+    "Sandbox_RotCanWait_Days_tooltip": "При значении 0 растение остаётся на этой стадии бессрочно. Если естественный срок дольше, он сохраняется."
+}

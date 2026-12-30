@@ -1,0 +1,10 @@
+Sandbox_CH = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "保護模式",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = 停用. 2 = 首次可採收階段. 3 = 最後採收階段（有種子）. 選擇要延長的採收階段。延長第一階段可能會延後結籽。",
+    Sandbox_RotCanWait_Mode_option1 = "停用",
+    Sandbox_RotCanWait_Mode_option2 = "首次可採收階段",
+    Sandbox_RotCanWait_Mode_option3 = "最後採收階段（有種子）",
+    Sandbox_RotCanWait_Days = "最短持續時間（天）",
+    Sandbox_RotCanWait_Days_tooltip = "設為 0 時，作物會永久停留在此階段。若自然持續時間較長，則保留原有時間。",
+}

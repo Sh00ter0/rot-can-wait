@@ -1,0 +1,10 @@
+Sandbox_TR = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Koruma modu",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Kapalı. 2 = İlk hasat aşaması. 3 = Son hasat aşaması (tohumlar). İlk aşamayı uzatmak tohum oluşumunu geciktirebilir.",
+    Sandbox_RotCanWait_Mode_option1 = "Kapalı",
+    Sandbox_RotCanWait_Mode_option2 = "İlk hasat aşaması",
+    Sandbox_RotCanWait_Mode_option3 = "Son hasat aşaması (tohumlar)",
+    Sandbox_RotCanWait_Days = "En kısa süre (gün)",
+    Sandbox_RotCanWait_Days_tooltip = "0 seçilirse bitki süresiz olarak bu aşamada kalır. Doğal süre daha uzunsa korunur.",
+}

@@ -1,0 +1,10 @@
+Sandbox_PL = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Tryb ochrony",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Wyłączony. 2 = Ochrona od pierwszego możliwego zbioru. 3 = Ochrona dopiero po pojawieniu się nasion (domyślnie). W trybie 2 bezterminowa ochrona może zatrzymać tworzenie nasion.",
+    Sandbox_RotCanWait_Mode_option1 = "Wyłączony",
+    Sandbox_RotCanWait_Mode_option2 = "Pierwszy etap zbioru",
+    Sandbox_RotCanWait_Mode_option3 = "Ostatni etap zbioru (nasiona)",
+    Sandbox_RotCanWait_Days = "Minimalny czas ochrony (dni)",
+    Sandbox_RotCanWait_Days_tooltip = "0 = bezterminowo. 1–365 = minimalna liczba dni w grze. Po zmianie z 0 czas liczy się od pierwszej kontroli. Skrócenie do terminu, który już minął, daje 24 godziny na zbiór.",
+}

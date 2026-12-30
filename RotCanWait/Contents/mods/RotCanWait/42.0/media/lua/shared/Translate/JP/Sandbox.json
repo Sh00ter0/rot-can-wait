@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "保護モード",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = 無効. 2 = 最初の収穫段階. 3 = 最後の収穫段階（種あり）. 延長する収穫段階を選びます。最初の段階を延長すると、種ができるのが遅れることがあります。",
+    "Sandbox_RotCanWait_Mode_option1": "無効",
+    "Sandbox_RotCanWait_Mode_option2": "最初の収穫段階",
+    "Sandbox_RotCanWait_Mode_option3": "最後の収穫段階（種あり）",
+    "Sandbox_RotCanWait_Days": "最短期間（日）",
+    "Sandbox_RotCanWait_Days_tooltip": "0 にするとこの段階で成長が止まります。自然な期間のほうが長い場合は、その期間が維持されます。"
+}

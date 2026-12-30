@@ -1,0 +1,10 @@
+Sandbox_IT = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Modalità di protezione",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Disattivata. 2 = Prima fase di raccolta. 3 = Ultima fase di raccolta (semi). Prolungare la prima può ritardare la produzione di semi.",
+    Sandbox_RotCanWait_Mode_option1 = "Disattivata",
+    Sandbox_RotCanWait_Mode_option2 = "Prima fase di raccolta",
+    Sandbox_RotCanWait_Mode_option3 = "Ultima fase di raccolta (semi)",
+    Sandbox_RotCanWait_Days = "Durata minima (giorni)",
+    Sandbox_RotCanWait_Days_tooltip = "Con 0 la pianta resta in questa fase a tempo indeterminato. Se la durata naturale è maggiore, viene mantenuta.",
+}

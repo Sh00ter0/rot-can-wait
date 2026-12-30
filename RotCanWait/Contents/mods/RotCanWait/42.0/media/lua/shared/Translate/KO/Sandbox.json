@@ -1,0 +1,10 @@
+{
+    "Sandbox_RotCanWait": "Rot Can Wait",
+    "Sandbox_RotCanWait_Mode": "보호 모드",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = 사용 안 함. 2 = 첫 수확 단계. 3 = 마지막 수확 단계 (씨앗). 첫 단계를 연장하면 씨앗이 늦게 생길 수 있습니다.",
+    "Sandbox_RotCanWait_Mode_option1": "사용 안 함",
+    "Sandbox_RotCanWait_Mode_option2": "첫 수확 단계",
+    "Sandbox_RotCanWait_Mode_option3": "마지막 수확 단계 (씨앗)",
+    "Sandbox_RotCanWait_Days": "최소 기간(일)",
+    "Sandbox_RotCanWait_Days_tooltip": "0으로 설정하면 이 단계가 무기한 유지됩니다. 원래 기간이 더 길면 그대로 유지됩니다."
+}

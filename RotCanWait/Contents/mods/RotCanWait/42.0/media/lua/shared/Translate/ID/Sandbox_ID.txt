@@ -1,0 +1,10 @@
+Sandbox_ID = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Mode perlindungan",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Nonaktif. 2 = Tahap panen pertama. 3 = Tahap panen terakhir (benih). Memperpanjang tahap pertama dapat menunda pembentukan benih.",
+    Sandbox_RotCanWait_Mode_option1 = "Nonaktif",
+    Sandbox_RotCanWait_Mode_option2 = "Tahap panen pertama",
+    Sandbox_RotCanWait_Mode_option3 = "Tahap panen terakhir (benih)",
+    Sandbox_RotCanWait_Days = "Durasi minimum (hari)",
+    Sandbox_RotCanWait_Days_tooltip = "Nilai 0 menahan tanaman pada tahap ini tanpa batas waktu. Durasi alami yang lebih lama tetap berlaku.",
+}

@@ -1,0 +1,10 @@
+Sandbox_CA = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "Mode de protecció",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Desactivat. 2 = Primera fase de collita. 3 = Última fase de collita (llavors). Allargar la primera pot retardar la producció de llavors.",
+    Sandbox_RotCanWait_Mode_option1 = "Desactivat",
+    Sandbox_RotCanWait_Mode_option2 = "Primera fase de collita",
+    Sandbox_RotCanWait_Mode_option3 = "Última fase de collita (llavors)",
+    Sandbox_RotCanWait_Days = "Durada mínima (dies)",
+    Sandbox_RotCanWait_Days_tooltip = "Amb 0, la fase es manté indefinidament. Es respecta la durada natural si és més llarga.",
+}

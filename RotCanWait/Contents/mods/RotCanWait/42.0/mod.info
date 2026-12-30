@@ -1,0 +1,12 @@
+name=Rot Can Wait - Configurable Harvest Window
+id=RotCanWait
+author=Shooter
+modversion=1.0.0
+versionMin=42.0.0
+category=features
+icon=icon.png
+poster=poster.png
+url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866045788
+description=Even at extreme Farming Speed settings, Rot Can Wait lets you choose how long ripe crops last before they rot. Head out on a supply run or finish building your base. Your crops can wait.
+description= In Sandbox Options, choose the first harvest stage or wait until seeds are ready. Set a minimum of 1 to 365 in-game days, or choose 0 to hold that stage indefinitely.
+description= Fertilizer and compost cannot shorten the protected stage. Crops still need care, and harvested food spoils as usual. Works in single-player and multiplayer.

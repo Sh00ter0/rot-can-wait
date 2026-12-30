@@ -1,0 +1,21 @@
+VERSION = 1,
+
+option RotCanWait.ProtectionMode
+{
+    type = enum,
+    numValues = 3,
+    default = 3,
+    page = RotCanWait,
+    translation = RotCanWait_Mode,
+    valueTranslation = RotCanWait_Mode,
+}
+
+option RotCanWait.ProtectionDuration
+{
+    type = integer,
+    min = 0,
+    max = 365,
+    default = 14,
+    page = RotCanWait,
+    translation = RotCanWait_Days,
+}

@@ -1,0 +1,10 @@
+Sandbox_TH = {
+    Sandbox_RotCanWait = "Rot Can Wait",
+    Sandbox_RotCanWait_Mode = "โหมดป้องกัน",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = ปิดใช้งาน. 2 = ระยะเก็บเกี่ยวแรก. 3 = ระยะเก็บเกี่ยวสุดท้าย (มีเมล็ด). เลือกระยะเก็บเกี่ยวที่ต้องการยืดเวลา การยืดระยะแรกอาจทำให้พืชออกเมล็ดช้าลง",
+    Sandbox_RotCanWait_Mode_option1 = "ปิดใช้งาน",
+    Sandbox_RotCanWait_Mode_option2 = "ระยะเก็บเกี่ยวแรก",
+    Sandbox_RotCanWait_Mode_option3 = "ระยะเก็บเกี่ยวสุดท้าย (มีเมล็ด)",
+    Sandbox_RotCanWait_Days = "ระยะเวลาขั้นต่ำ (วัน)",
+    Sandbox_RotCanWait_Days_tooltip = "ค่า 0 ทำให้พืชอยู่ในระยะนี้ตลอดไป หากระยะเวลาตามธรรมชาตินานกว่าจะคงไว้ตามเดิม",
+}
