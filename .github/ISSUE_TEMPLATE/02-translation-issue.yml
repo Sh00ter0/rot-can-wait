@@ -1,0 +1,44 @@
+name: Translation issue
+description: Report missing, incorrect or unclear text in Rot Can Wait.
+title: "[Translation] "
+labels: ["documentation"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language and region
+      description: Use the language selected in Project Zomboid. Include the regional variant if available.
+      placeholder: "Português (Brasil) / PTBR"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where did you see the text?
+      placeholder: "Sandbox Options > Rot Can Wait > Protection mode > tooltip"
+    validations:
+      required: true
+  - type: textarea
+    id: current-text
+    attributes:
+      label: Current text
+      description: Copy the text exactly as it appears, including any untranslated key. If the field is empty, write "blank".
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change?
+      description: Explain the problem or suggest a correction in the target language. You can write your report in that language too.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Game and mod versions
+      placeholder: "Project Zomboid 42.23.0, Rot Can Wait 1.0.0"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or extra context
+      description: A screenshot helps with clipped labels or missing characters. Hide personal information before posting.

@@ -1,0 +1,32 @@
+ROT CAN WAIT {VERSION} - LOCAL INSTALLATION
+Project Zomboid Build 42 | Windows | Mod ID: RotCanWait
+
+Steam Workshop
+https://steamcommunity.com/sharedfiles/filedetails/?id=3866045788
+
+Use either the local version or the Steam Workshop subscription.
+Avoid enabling both copies at once.
+
+INSTALLATION
+1. Close Project Zomboid and extract the ZIP to a temporary folder.
+2. Press Win + R, enter %USERPROFILE%\Zomboid and press Enter.
+   Open the mods folder. Create it if it does not exist.
+3. If you are updating, back up your save and move the old RotCanWait
+   folder out of mods first. Copy the entire new RotCanWait folder
+   into mods, including both the 42.0 and common folders.
+4. Check that mod.info is at this exact path:
+   %USERPROFILE%\Zomboid\mods\RotCanWait\42.0\mod.info
+5. Start the game and enable Rot Can Wait in the Mods menu.
+   For an existing world, select Load, choose your save and enable
+   Rot Can Wait in that save's mod settings.
+
+SETTINGS
+Open Sandbox Options > Rot Can Wait. By default, crops stay at the
+final harvest stage for at least 14 in-game days. Set Minimum duration
+to 0 to hold the selected stage indefinitely. Choose the final stage
+if you want crops to produce seeds before growth pauses.
+
+UPGRADING FROM EARLY BUILDS
+Protection history stored under RotCanWait14.Stages does not carry
+over. The mod applies your current settings to eligible crops the
+first time it checks them.

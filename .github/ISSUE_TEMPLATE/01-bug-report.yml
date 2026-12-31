@@ -1,0 +1,81 @@
+name: Bug report
+description: Report a problem with crop protection, sandbox settings or multiplayer.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [check existing issues](https://github.com/Sh00ter0/rot-can-wait/issues) first. For incorrect or missing text, use the translation form.
+  - type: input
+    id: versions
+    attributes:
+      label: Game and mod versions
+      placeholder: "Project Zomboid 42.23.0, Rot Can Wait 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did this happen?
+      options:
+        - Single-player
+        - Multiplayer hosted from the game
+        - Dedicated server
+        - Main menu or mod manager
+        - Other or unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Installation method
+      options:
+        - Steam Workshop
+        - GitHub release or local installation
+        - Other or unknown
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened and what did you expect?
+      description: Include the crop and harvest stage if relevant.
+      placeholder: "I expected mature carrots to stay harvestable, but they rotted after the server restarted."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Mention any fertilizer, compost, save reloads or server restarts. If it only happened once, describe what you did just before it happened.
+      placeholder: |
+        1. Plant ...
+        2. Wait until ...
+        3. Change ...
+    validations:
+      required: true
+  - type: dropdown
+    id: protection-mode
+    attributes:
+      label: Protection mode
+      options:
+        - "1 - Disabled"
+        - "2 - First harvest stage"
+        - "3 - Final harvest stage"
+        - Unknown or unrelated
+  - type: input
+    id: duration
+    attributes:
+      label: Minimum duration in game days
+      description: Enter 0 for indefinite protection or a number from 1 to 365.
+      placeholder: "14"
+  - type: textarea
+    id: context
+    attributes:
+      label: Settings and other mods
+      description: Include FarmingSpeedNew, any recent changes to protection settings and other farming mods in load order, if known.
+      placeholder: "FarmingSpeedNew = 100. Changed ProtectionDuration from 0 to 14 after a restart."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or relevant log lines
+      description: Remove passwords, tokens, IP addresses and personal information before posting. Avoid uploading full server configurations.
