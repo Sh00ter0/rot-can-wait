@@ -1,0 +1,2 @@
+# Python 3.12 x64 on windows-latest
+lupa==2.9 --hash=sha256:5ee6bb99a6b5c358ea316146cfb72535c62181c9e58f82686dffe1bd21e1eda4

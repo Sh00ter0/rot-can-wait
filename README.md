@@ -1,5 +1,7 @@
 # Rot Can Wait
 
+[![Steam compatibility](https://github.com/Sh00ter0/rot-can-wait/actions/workflows/compatibility.yml/badge.svg?branch=main)](https://github.com/Sh00ter0/rot-can-wait/actions/workflows/compatibility.yml)
+
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866045788) · [GitHub](https://github.com/Sh00ter0/rot-can-wait) · [Report an issue](https://github.com/Sh00ter0/rot-can-wait/issues)
 
 **Project Zomboid Build 42** · Workshop ID `3866045788` · Mod ID `RotCanWait`

@@ -1,0 +1,96 @@
+name: Steam compatibility
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+  workflow_call:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ['**']
+    paths:
+      - 'RotCanWait/**'
+      - 'tests/compatibility/**'
+      - 'scripts/check_compatibility.py'
+      - 'scripts/fetch_farming.ps1'
+      - '.github/workflows/compatibility.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    outputs:
+      incompatible: ${{ steps.tests.outputs.incompatible }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Install pinned Lua runtime
+        run: |
+          python -m pip install --only-binary=:all: --require-hashes -r tests/compatibility/requirements.txt
+      - name: Fetch public Farming scripts anonymously
+        timeout-minutes: 8
+        run: ./scripts/fetch_farming.ps1 -WorkDir "$env:RUNNER_TEMP/pz"
+      - name: Check signatures and exercise every crop
+        id: tests
+        timeout-minutes: 3
+        run: |
+          $dir = "$env:RUNNER_TEMP/pz"
+          $manifest = (Get-Content "$dir/manifest-id.txt" -Raw).Trim()
+          python scripts/check_compatibility.py "$dir/server/media/lua/server/Farming" --manifest $manifest --report "$env:RUNNER_TEMP/compatibility.txt"
+          $code = $LASTEXITCODE
+          if ($code -eq 2 -and (Test-Path "$env:RUNNER_TEMP/compatibility.txt")) {
+            'incompatible=true' >> $env:GITHUB_OUTPUT
+          }
+          exit $code
+      - name: Summarize result
+        if: always()
+        run: |
+          '## Steam compatibility' >> $env:GITHUB_STEP_SUMMARY
+          $report = "$env:RUNNER_TEMP/compatibility.txt"
+          if (Test-Path $report) {
+            Get-Content $report | ForEach-Object { "    $_" } >> $env:GITHUB_STEP_SUMMARY
+          } else {
+            'No test result. Check the setup and Steam download logs before retrying.' >> $env:GITHUB_STEP_SUMMARY
+          }
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: compatibility-report
+          path: ${{ runner.temp }}/compatibility.txt
+          if-no-files-found: ignore
+          retention-days: 14
+
+  report:
+    needs: check
+    if: >-
+      always() && needs.check.outputs.incompatible == 'true' &&
+      github.event_name != 'pull_request' &&
+      (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    concurrency: rot-can-wait-compatibility-issue
+    steps:
+      - name: Open one tracking issue per unresolved failure
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title='[Compatibility] Review Project Zomboid farming changes'
+          open=$(gh issue list --state open --limit 1000 --json title --jq '.[].title')
+          if grep -Fqx "$title" <<< "$open"; then
+            echo "An open issue already tracks the failure."
+            exit 0
+          fi
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          gh issue create --title "$title" --label bug --body "The server Lua compatibility check failed for commit $GITHUB_SHA. See the [run summary and compatibility report]($url) for the Steam manifest, file changes and failing checks. Review the mod, upstream scripts and test fixtures before releasing."
