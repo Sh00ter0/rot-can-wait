@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] är en mod för dig som har ändrat grödornas tillväxthastighet. Du kan förlänga ett skördestadium eller pausa tillväxten helt innan plantan bildar frön eller ruttnar.
+
+[h3]Exempel — morötter[/h3]
+[list]
+[*]Groddplanta (fas 1 och 2)
+[*]Ung planta (fas 3 och 4)
+[*]Nästan skördeklar (fas 5)
+[*][b]Skördeklar (fas 6)[/b]
+[*][b]I blom (fas 7)[/b]
+[/list]
+
+I moddens inställningar kan du välja att fördröja eller stoppa tillväxten i fas [b]6[/b] eller [b]7[/b].
+
+[hr][/hr]
+
+[h3]Sandlådeinställningar[/h3]
+[table]
+[tr][th]Inställning[/th][th]Tillgängliga alternativ[/th][/tr]
+[tr][td]Skyddsläge[/td][td][b]Avstängt[/b] — stänger av modden
+[b]Första skördestadiet[/b] — stoppar eller fördröjer tillväxten i fas 6
+[b]Sista skördestadiet (frön)[/b] — stoppar eller fördröjer tillväxten i fas 7[/td][/tr]
+[tr][td]Minsta varaktighet (dagar)[/td][td][b]0[/b] — stoppar tillväxten på obestämd tid
+[b]1–365[/b] — minsta antal speldagar som plantan stannar i detta stadium[/td][/tr]
+[/table]
+
+[h3]Inställningar för flerspelarläge[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Inställning[/th][th]Tillgängliga alternativ[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — stänger av modden
+[b]2[/b] — stoppar eller fördröjer tillväxten i fas 6
+[b]3[/b] — stoppar eller fördröjer tillväxten i fas 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — stoppar tillväxten på obestämd tid
+[b]1–365[/b] — minsta antal speldagar som plantan stannar i detta stadium[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Avinstallera modden[/h3]
+Om du tar bort modden direkt behåller varje planta den sparade tidpunkten för nästa stadium. Den medföljande avinstallationsmodulen beräknar en ny tidpunkt för varje registrerad planta utifrån den aktuella tillväxthastigheten. Det gäller även i områden som inte är inlästa.
+
+[olist]
+[*]Skörda det du vill behålla och säkerhetskopiera världen. Låt skyddet vara på tills du byter modul. Om du stänger av det i förväg kan de uppgifter som behövs för avinstallationen raderas.
+[*]Avsluta spelet eller stoppa servern. Ersätt [b]RotCanWait[/b] med [b]RotCanWait_Uninstaller[/b] i listan över aktiva moddar. Behåll Workshop-ID [b]3866045788[/b]. Aktivera aldrig båda modulerna samtidigt.
+[*]Starta världen och kontrollera konsolen eller loggen.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] eller [b]Cleanup already completed[/b] — spara världen, avsluta spelet eller stoppa servern och ta sedan bort [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — låt [b]RotCanWait_Uninstaller[/b] vara aktiv, åtgärda de rapporterade problemen och starta om världen. Plantor som redan har återställts hoppas över.
+[/list]
+
+Jag kan inte garantera att modden fungerar tillsammans med andra odlingsmoddar. Jag rekommenderar att du läser in den här modden före andra moddar som påverkar grödor eller odling.
+
+Om du hittar en bugg i modden får du gärna beskriva den utförligt i en kommentar eller skapa ett ärende på GitHub.
+
+[hr][/hr]
+
+[i]Den här översättningen har tagits fram med hjälp av artificiell intelligens. Om du upptäcker ett översättningsfel får du gärna lämna en kommentar eller [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]skapa ett ärende på GitHub[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]Projektet på GitHub[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller
