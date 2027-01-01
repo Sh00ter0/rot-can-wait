@@ -20,13 +20,17 @@ INSTALLATION
    For an existing world, select Load, choose your save and enable
    Rot Can Wait in that save's mod settings.
 
+OPTIONAL UNINSTALLER
+Keep RotCanWait_Uninstaller disabled during normal play. To remove the mod,
+back up your world. Copy the RotCanWait_Uninstaller folder into mods.
+Replace RotCanWait with RotCanWait_Uninstaller in the active mods for this save.
+Start the world. Check the log for [RotCanWait Uninstaller] Cleanup completed.
+Save the world, exit and remove both modules. If cleanup is incomplete,
+keep the uninstaller installed and investigate pending records first.
+The uninstaller uses the current farming speed. No configuration is needed.
+
 SETTINGS
 Open Sandbox Options > Rot Can Wait. By default, crops stay at the
 final harvest stage for at least 14 in-game days. Set Minimum duration
 to 0 to hold the selected stage indefinitely. Choose the final stage
 if you want crops to produce seeds before growth pauses.
-
-UPGRADING FROM EARLY BUILDS
-Protection history stored under RotCanWait14.Stages does not carry
-over. The mod applies your current settings to eligible crops the
-first time it checks them.

@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Optional RotCanWait_Uninstaller module for restoring natural crop timers once per tracked plot. Includes retry support and console status messages.
+
 ## [1.0.0] - 2026-12-30
 
 ### Added

@@ -1,10 +1,10 @@
 Sandbox_NL = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Beschermingsmodus",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Uitgeschakeld. 2 = Eerste oogstfase. 3 = Laatste oogstfase (zaden). Een langere eerste fase kan de zaadvorming vertragen.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Uitgeschakeld. 2 = Eerste oogstfase. 3 = Laatste oogstfase (zaden, standaard). Als de plant voor onbepaalde tijd in de eerste oogstfase blijft, vormt hij mogelijk nooit zaden.",
     Sandbox_RotCanWait_Mode_option1 = "Uitgeschakeld",
     Sandbox_RotCanWait_Mode_option2 = "Eerste oogstfase",
     Sandbox_RotCanWait_Mode_option3 = "Laatste oogstfase (zaden)",
     Sandbox_RotCanWait_Days = "Minimale duur (dagen)",
-    Sandbox_RotCanWait_Days_tooltip = "Bij 0 blijft de plant voor onbepaalde tijd in deze fase. Een langere natuurlijke duur blijft behouden.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = onbeperkt. 1–365 = minimumduur in speldagen. Als je 0 vervangt door een aantal dagen, gaat de termijn in bij de volgende controle van de plant. Is de verkorte termijn al verstreken, dan heb je nog 24 uur in het spel om te oogsten.",
 }

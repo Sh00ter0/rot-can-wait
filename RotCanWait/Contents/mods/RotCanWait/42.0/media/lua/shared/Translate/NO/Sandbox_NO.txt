@@ -1,10 +1,10 @@
 Sandbox_NO = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Beskyttelsesmodus",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Deaktivert. 2 = Første innhøstingsfase. 3 = Siste innhøstingsfase (frø). En lengre første fase kan forsinke frødannelsen.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Deaktivert. 2 = Første innhøstingsfase. 3 = Siste innhøstingsfase (frø, standard). Hvis planten holdes i den første innhøstingsfasen på ubestemt tid, kan det hende at den aldri danner frø.",
     Sandbox_RotCanWait_Mode_option1 = "Deaktivert",
     Sandbox_RotCanWait_Mode_option2 = "Første innhøstingsfase",
     Sandbox_RotCanWait_Mode_option3 = "Siste innhøstingsfase (frø)",
     Sandbox_RotCanWait_Days = "Minste varighet (dager)",
-    Sandbox_RotCanWait_Days_tooltip = "0 holder planten i denne fasen på ubestemt tid. En lengre naturlig varighet beholdes.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = ingen tidsgrense. 1–365 = minste antall dager i spillet. Når du endrer verdien fra 0 til et antall dager, starter perioden ved neste kontroll av planten. Hvis den forkortede perioden allerede er utløpt, får du 24 timer ekstra i spillet til å høste.",
 }

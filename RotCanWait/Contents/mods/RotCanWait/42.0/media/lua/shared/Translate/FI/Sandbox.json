@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "Suojaustila",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = Pois käytöstä. 2 = Ensimmäinen sadonkorjuuvaihe. 3 = Viimeinen sadonkorjuuvaihe (siemenet). Ensimmäisen vaiheen pidentäminen voi viivästyttää siementen muodostumista.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Pois käytöstä. 2 = Ensimmäinen sadonkorjuuvaihe. 3 = Viimeinen sadonkorjuuvaihe (siemenet, oletus). Jos kasvi jää pysyvästi ensimmäiseen sadonkorjuuvaiheeseen, siemeniä ei välttämättä muodostu lainkaan.",
     "Sandbox_RotCanWait_Mode_option1": "Pois käytöstä",
     "Sandbox_RotCanWait_Mode_option2": "Ensimmäinen sadonkorjuuvaihe",
     "Sandbox_RotCanWait_Mode_option3": "Viimeinen sadonkorjuuvaihe (siemenet)",
     "Sandbox_RotCanWait_Days": "Vähimmäiskesto (päivää)",
-    "Sandbox_RotCanWait_Days_tooltip": "Arvo 0 pitää kasvin tässä vaiheessa pysyvästi. Pidempi luonnollinen kesto säilyy."
+    "Sandbox_RotCanWait_Days_tooltip": "0 = rajaton. 1–365 = vähimmäiskesto pelipäivinä. Kun arvo 0 muutetaan päivien määräksi, aika alkaa kulua kasvin seuraavasta tarkistuksesta. Jos lyhennetty aika on jo kulunut, sadonkorjuuseen jää vielä 24 pelituntia."
 }

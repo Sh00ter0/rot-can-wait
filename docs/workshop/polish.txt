@@ -1,0 +1,67 @@
+[b]Rot Can Wait[/b] przyda się, gdy zmieniasz tempo wzrostu roślin. Możesz wydłużyć wybrany etap zbioru lub zatrzymać na nim rozwój rośliny, zanim wytworzy nasiona albo zgnije.
+
+[h3]Przykład — Marchewki[/h3]
+[list]
+[*]Sadzonka (fazy 1–2)
+[*]Kiełkujące (fazy 3–4)
+[*]Prawie do zbioru (faza 5)
+[*][b]Do zbioru (faza 6)[/b]
+[*][b]Kwitnące (faza 7)[/b]
+[/list]
+
+W tym przykładzie możesz opóźnić lub zatrzymać rozwój rośliny w fazie [b]6[/b] albo [b]7[/b].
+
+[hr][/hr]
+
+[h3]Ustawienia piaskownicy[/h3]
+[table]
+[tr][th]Ustawienie[/th][th]Dostępne opcje[/th][/tr]
+[tr][td]Tryb ochrony[/td][td][b]Wyłączony[/b] — wyłącza mod
+[b]Pierwszy etap zbioru[/b] — zatrzymuje lub opóźnia rozwój rośliny w fazie 6
+[b]Ostatni etap zbioru (nasiona)[/b] — zatrzymuje lub opóźnia rozwój rośliny w fazie 7[/td][/tr]
+[tr][td]Minimalny czas ochrony (dni)[/td][td][b]0[/b] — zatrzymuje dalszy rozwój bezterminowo
+[b]1–365[/b] — minimalna liczba dni w grze, przez które roślina pozostanie w tej fazie[/td][/tr]
+[/table]
+
+[h3]Ustawienia gry wieloosobowej[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Ustawienie[/th][th]Dostępne opcje[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — wyłącza mod
+[b]2[/b] — zatrzymuje lub opóźnia rozwój rośliny w fazie 6
+[b]3[/b] — zatrzymuje lub opóźnia rozwój rośliny w fazie 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — zatrzymuje dalszy rozwój bezterminowo
+[b]1–365[/b] — minimalna liczba dni w grze, przez które roślina pozostanie w tej fazie[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Odinstalowywanie moda[/h3]
+Po bezpośrednim usunięciu moda każda roślina zachowuje zapisany termin przejścia do kolejnej fazy. Dołączony deinstalator wyznacza go od nowa według aktualnego tempa wzrostu dla upraw objętych ochroną, również w niewczytanych częściach mapy.
+
+[olist]
+[*]Zbierz plony, które chcesz zachować, i zrób kopię zapasową świata. Nie wyłączaj wcześniej ochrony w ustawieniach, bo możesz utracić dane potrzebne deinstalatorowi.
+[*]Zatrzymaj grę lub serwer. Na liście aktywnych modów zastąp [b]RotCanWait[/b] modułem [b]RotCanWait_Uninstaller[/b]. Zachowaj Workshop ID [b]3866045788[/b]. Nigdy nie włączaj obu modułów jednocześnie.
+[*]Uruchom świat i sprawdź konsolę lub dziennik.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] lub [b]Cleanup already completed[/b] — zapisz świat, zamknij grę lub zatrzymaj serwer i usuń [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — pozostaw [b]RotCanWait_Uninstaller[/b] włączony, rozwiąż zgłoszone problemy i uruchom świat ponownie. Deinstalator pominie już przywrócone uprawy.
+[/list]
+
+Nie mogę zagwarantować zgodności z innymi modami zmieniającymi uprawę roślin. Zalecam wczytywanie tego moda przed innymi modami rolniczymi.
+
+Jeśli zauważysz błąd w działaniu lub tłumaczeniu, opisz go dokładnie w komentarzu albo zgłoś w repozytorium na GitHubie.
+
+[hr][/hr]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]Repozytorium na GitHubie[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

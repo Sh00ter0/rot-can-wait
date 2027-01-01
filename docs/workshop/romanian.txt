@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] este creat pentru jocurile cu viteză de creștere personalizată. Poți prelungi o etapă de recoltare sau opri creșterea înainte ca planta să producă semințe ori să putrezească.
+
+[h3]Exemplu — Morcovi[/h3]
+[list]
+[*]Răsad (faza 1–2)
+[*]Tânără (faza 3–4)
+[*]Aproape Gata de Recoltare (faza 5)
+[*][b]Gata de recoltare (faza 6)[/b]
+[*][b]Înflorită (faza 7)[/b]
+[/list]
+
+În acest exemplu poți întârzia sau opri creșterea în faza [b]6[/b] sau [b]7[/b].
+
+[hr][/hr]
+
+[h3]Opțiuni Sandbox[/h3]
+[table]
+[tr][th]Setare[/th][th]Opțiuni disponibile[/th][/tr]
+[tr][td]Mod de protecție[/td][td][b]Dezactivat[/b] — dezactivează modul
+[b]Prima etapă de recoltare[/b] — oprește sau întârzie creșterea în faza 6
+[b]Ultima etapă de recoltare (semințe)[/b] — oprește sau întârzie creșterea în faza 7[/td][/tr]
+[tr][td]Durată minimă (zile)[/td][td][b]0[/b] — oprește creșterea pe termen nelimitat
+[b]1–365[/b] — numărul minim de zile de joc petrecute în această fază[/td][/tr]
+[/table]
+
+[h3]Opțiuni multiplayer[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Setare[/th][th]Opțiuni disponibile[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — dezactivează modul
+[b]2[/b] — oprește sau întârzie creșterea în faza 6
+[b]3[/b] — oprește sau întârzie creșterea în faza 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — oprește creșterea pe termen nelimitat
+[b]1–365[/b] — numărul minim de zile de joc petrecute în această fază[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Dezinstalare[/h3]
+Dacă elimini direct modul, fiecare plantă păstrează termenul salvat pentru faza următoare. Programul de dezinstalare inclus recalculează termenul pentru culturile înregistrate la viteza actuală de creștere, inclusiv în zonele neîncărcate.
+
+[olist]
+[*]Recoltează ce vrei să păstrezi și fă o copie de siguranță a lumii. Dacă dezactivezi mai întâi protecția, poți pierde datele necesare.
+[*]Închide jocul sau oprește serverul. În lista de moduri active, înlocuiește [b]RotCanWait[/b] cu [b]RotCanWait_Uninstaller[/b]. Păstrează ID-ul Workshop [b]3866045788[/b]. Nu activa niciodată ambele module simultan.
+[*]Pornește lumea și verifică consola sau jurnalul.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] sau [b]Cleanup already completed[/b] — salvează lumea, încheie sesiunea și elimină [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — lasă [b]RotCanWait_Uninstaller[/b] activ, rezolvă problemele semnalate și repornește lumea. Culturile deja restaurate vor fi omise.
+[/list]
+
+Nu pot garanta compatibilitatea cu alte moduri agricole. Recomand încărcarea acestui mod înaintea celorlalte moduri care modifică agricultura.
+
+Dacă găsești o eroare în mod, descrie problema în detaliu într-un comentariu sau deschide un tichet pe GitHub.
+
+[hr][/hr]
+
+[i]Această traducere a fost generată cu ajutorul inteligenței artificiale. Dacă observi o greșeală de traducere, lasă un comentariu sau [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]deschide un tichet pe GitHub[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]Depozit GitHub[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

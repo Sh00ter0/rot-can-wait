@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] は作物の成長速度を変更して遊ぶ方向けの MOD です。収穫できる期間を延ばしたり、種ができる前や作物が腐る前に成長を止めたりできます。
+
+[h3]成長の例 — ニンジン[/h3]
+[list]
+[*]播種期 (第1–2段階)
+[*]発芽期 (第3–4段階)
+[*]収穫期間近 (第5段階)
+[*][b]収穫期 (第6段階)[/b]
+[*][b]開花期 (第7段階)[/b]
+[/list]
+
+この例では、第 [b]6[/b] 段階または第 [b]7[/b] 段階で成長を遅らせたり止めたりできます。
+
+[hr][/hr]
+
+[h3]サンドボックス設定[/h3]
+[table]
+[tr][th]設定項目[/th][th]選択肢[/th][/tr]
+[tr][td]保護モード[/td][td][b]無効[/b] — MOD を無効にする
+[b]最初の収穫段階[/b] — 第 6 段階で成長を止めるか遅らせる
+[b]最後の収穫段階（種あり）[/b] — 第 7 段階で成長を止めるか遅らせる[/td][/tr]
+[tr][td]最短期間（日）[/td][td][b]0[/b] — 無期限に成長を止める
+[b]1–365[/b] — この段階を維持する最低日数（ゲーム内）[/td][/tr]
+[/table]
+
+[h3]マルチプレイ設定[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]設定項目[/th][th]選択肢[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — MOD を無効にする
+[b]2[/b] — 第 6 段階で成長を止めるか遅らせる
+[b]3[/b] — 第 7 段階で成長を止めるか遅らせる[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — 無期限に成長を止める
+[b]1–365[/b] — この段階を維持する最低日数（ゲーム内）[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]MOD の削除方法[/h3]
+そのまま MOD を外すと、作物ごとに保存された次の段階への移行時刻が残ります。付属のアンインストーラーは現在の成長速度に基づき、未読み込みの地域も含め、記録された作物の移行時刻を再計算します。
+
+[olist]
+[*]必要な作物を収穫し、ワールドのバックアップを取ってください。先に保護を無効にすると、必要な記録が消える場合があります。
+[*]ゲームを終了するかサーバーを停止します。有効な MOD の一覧で [b]RotCanWait[/b] を [b]RotCanWait_Uninstaller[/b] に入れ替えます。ワークショップ ID [b]3866045788[/b] はそのままにしてください。両方を同時に有効にしないでください。
+[*]ワールドを起動し、コンソールかログを確認します。
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] または [b]Cleanup already completed[/b] — ワールドを保存し、ゲームを終了するかサーバーを停止してから [b]RotCanWait_Uninstaller[/b] を外します。
+[*][b]Incomplete[/b] — [b]RotCanWait_Uninstaller[/b] を有効にしたまま、表示された問題を解決してワールドを再起動します。処理済みの作物はスキップされます。
+[/list]
+
+ほかの農業 MOD との互換性は保証できません。作物や農業を変更するほかの MOD より先にこの MOD を読み込むことをおすすめします。
+
+MOD の不具合を見つけた場合はコメントで詳細をお知らせいただくか、GitHub で Issue を作成してください。
+
+[hr][/hr]
+
+[i]この翻訳は人工知能（AI）を使って生成しました。誤訳にお気づきの場合は、コメントでお知らせいただくか、[url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]GitHub で Issue を作成[/url]してください。[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub リポジトリ[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

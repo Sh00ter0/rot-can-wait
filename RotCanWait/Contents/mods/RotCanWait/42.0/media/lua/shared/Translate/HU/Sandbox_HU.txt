@@ -1,10 +1,10 @@
 Sandbox_HU = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Védelmi mód",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Kikapcsolva. 2 = Első betakarítási szakasz. 3 = Utolsó betakarítási szakasz (magok). Az első szakasz meghosszabbítása késleltetheti a magképződést.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Kikapcsolva. 2 = Első betakarítási szakasz. 3 = Utolsó betakarítási szakasz (magok, alapértelmezett). Ha a növény korlátlan ideig az első betakarítási szakaszban marad, előfordulhat, hogy soha nem hoz magot.",
     Sandbox_RotCanWait_Mode_option1 = "Kikapcsolva",
     Sandbox_RotCanWait_Mode_option2 = "Első betakarítási szakasz",
     Sandbox_RotCanWait_Mode_option3 = "Utolsó betakarítási szakasz (magok)",
     Sandbox_RotCanWait_Days = "Minimális időtartam (nap)",
-    Sandbox_RotCanWait_Days_tooltip = "0 esetén a növény végleg ebben a szakaszban marad. A hosszabb természetes időtartam megmarad.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = korlátlan idő. 1–365 = a védelem minimális időtartama játékbeli napokban. Ha a 0 helyett megadod a napok számát, a visszaszámlálás a növény következő ellenőrzésekor indul. Ha a lerövidített idő már lejárt, még 24 játékbeli órád marad a betakarításra.",
 }

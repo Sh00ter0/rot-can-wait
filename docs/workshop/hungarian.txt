@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] azoknak készült, akik módosítják a növények növekedési sebességét. Meghosszabbíthatod a kiválasztott betakarítási szakaszt, vagy teljesen megállíthatod a növekedést, mielőtt a növény magot hozna vagy elrothadna.
+
+[h3]Példa — Sárgarépa[/h3]
+[list]
+[*]Csírázik (1–2. szakasz)
+[*]Növekszik (3–4. szakasz)
+[*]Hamarosan leszedhető (5. szakasz)
+[*][b]Leszedhető (6. szakasz)[/b]
+[*][b]Virágzik (7. szakasz)[/b]
+[/list]
+
+Ebben a példában a [b]6[/b]. vagy a [b]7[/b]. szakaszban késleltetheted vagy állíthatod meg a növekedést.
+
+[hr][/hr]
+
+[h3]Homokozó beállításai[/h3]
+[table]
+[tr][th]Beállítás[/th][th]Lehetőségek[/th][/tr]
+[tr][td]Védelmi mód[/td][td][b]Kikapcsolva[/b] — kikapcsolja a modot
+[b]Első betakarítási szakasz[/b] — megállítja vagy késlelteti a növekedést a 6. szakaszban
+[b]Utolsó betakarítási szakasz (magok)[/b] — megállítja vagy késlelteti a növekedést a 7. szakaszban[/td][/tr]
+[tr][td]Minimális időtartam (nap)[/td][td][b]0[/b] — határozatlan időre megállítja a növekedést
+[b]1–365[/b] — a szakasz minimális időtartama játékbeli napokban[/td][/tr]
+[/table]
+
+[h3]Többjátékos beállítások[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Beállítás[/th][th]Lehetőségek[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — kikapcsolja a modot
+[b]2[/b] — megállítja vagy késlelteti a növekedést a 6. szakaszban
+[b]3[/b] — megállítja vagy késlelteti a növekedést a 7. szakaszban[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — határozatlan időre megállítja a növekedést
+[b]1–365[/b] — a szakasz minimális időtartama játékbeli napokban[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]A mod eltávolítása[/h3]
+Ha egyszerűen eltávolítod a modot, a következő szakasz mentett időpontja megmarad. A mellékelt eltávolító az aktuális növekedési sebesség alapján újraszámítja ezt az időpontot a nyilvántartott növényeknél, a be nem töltött területeken is.
+
+[olist]
+[*]Takarítsd be, amit meg szeretnél tartani, és készíts biztonsági másolatot a világról. Ha előre kikapcsolod a védelmet, elveszhetnek a szükséges adatok.
+[*]Zárd be a játékot vagy állítsd le a szervert. Az aktív modok között a [b]RotCanWait[/b] helyére kerüljön a [b]RotCanWait_Uninstaller[/b]. Tartsd meg a [b]3866045788[/b] műhelyazonosítót. Soha ne kapcsold be egyszerre mindkét modult.
+[*]Indítsd el a világot, és nézd meg a konzolt vagy a naplót.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] vagy [b]Cleanup already completed[/b] — mentsd el a világot, lépj ki, majd távolítsd el a [b]RotCanWait_Uninstaller[/b] modult.
+[*][b]Incomplete[/b] — hagyd bekapcsolva a [b]RotCanWait_Uninstaller[/b] modult, javítsd a jelzett hibákat, majd indítsd újra a világot. A már helyreállított növények kimaradnak.
+[/list]
+
+Más mezőgazdasági modokkal nem garantálom a kompatibilitást. Azt javaslom, hogy ezt a modot töltsd be a többi növénytermesztési mod előtt.
+
+Ha hibát találsz a modban, írd le részletesen egy hozzászólásban, vagy jelentsd a GitHubon.
+
+[hr][/hr]
+
+[i]Ez a fordítás mesterséges intelligenciával készült. Ha fordítási hibát találsz, írj hozzászólást, vagy [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]jelentsd a hibát a GitHubon[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub-tároló[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

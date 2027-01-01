@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] sopii peleihin, joissa kasvien kasvunopeutta on muutettu. Voit pidentää sadonkorjuuvaihetta tai pysäyttää kasvun kokonaan ennen kuin kasvi tuottaa siemeniä tai mätänee.
+
+[h3]Esimerkki — Porkkana[/h3]
+[list]
+[*]Taimi (vaihe 1–2)
+[*]Nuori (vaihe 3–4)
+[*]Melkein valmis korjattavaksi (vaihe 5)
+[*][b]Valmiina sadonkorjuuseen (vaihe 6)[/b]
+[*][b]Kukkiva (vaihe 7)[/b]
+[/list]
+
+Tässä esimerkissä voit hidastaa kasvua tai pysäyttää sen vaiheessa [b]6[/b] tai [b]7[/b].
+
+[hr][/hr]
+
+[h3]Hiekkalaatikon asetukset[/h3]
+[table]
+[tr][th]Asetus[/th][th]Vaihtoehdot[/th][/tr]
+[tr][td]Suojaustila[/td][td][b]Pois käytöstä[/b] — poistaa modin käytöstä
+[b]Ensimmäinen sadonkorjuuvaihe[/b] — pysäyttää kasvun tai hidastaa sitä vaiheessa 6
+[b]Viimeinen sadonkorjuuvaihe (siemenet)[/b] — pysäyttää kasvun tai hidastaa sitä vaiheessa 7[/td][/tr]
+[tr][td]Vähimmäiskesto (päivää)[/td][td][b]0[/b] — pysäyttää kasvun toistaiseksi
+[b]1–365[/b] — vaiheen vähimmäiskesto pelipäivinä[/td][/tr]
+[/table]
+
+[h3]Moninpelin asetukset[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Asetus[/th][th]Vaihtoehdot[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — poistaa modin käytöstä
+[b]2[/b] — pysäyttää kasvun tai hidastaa sitä vaiheessa 6
+[b]3[/b] — pysäyttää kasvun tai hidastaa sitä vaiheessa 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — pysäyttää kasvun toistaiseksi
+[b]1–365[/b] — vaiheen vähimmäiskesto pelipäivinä[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Modin poistaminen[/h3]
+Jos poistat modin suoraan, seuraavan vaiheen tallennettu ajankohta säilyy. Mukana tuleva poistomoduuli laskee seurattujen kasvien ajankohdat uudelleen nykyisen kasvunopeuden mukaan myös alueilla, joita ei ole ladattu.
+
+[olist]
+[*]Korjaa haluamasi sato ja varmuuskopioi maailma. Jos poistat suojauksen käytöstä etukäteen, tarvittavat tiedot voivat kadota.
+[*]Sulje peli tai pysäytä palvelin. Vaihda käytössä olevien modien luettelossa [b]RotCanWait[/b] moduuliin [b]RotCanWait_Uninstaller[/b]. Säilytä Workshop-tunnus [b]3866045788[/b]. Älä koskaan käytä molempia moduuleja yhtä aikaa.
+[*]Käynnistä maailma ja tarkista konsoli tai loki.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] tai [b]Cleanup already completed[/b] — tallenna maailma, lopeta istunto ja poista [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — pidä [b]RotCanWait_Uninstaller[/b] käytössä, ratkaise ilmoitetut ongelmat ja käynnistä maailma uudelleen. Jo käsitellyt kasvit ohitetaan.
+[/list]
+
+En voi taata yhteensopivuutta muiden viljelymodien kanssa. Suosittelen lataamaan tämän modin ennen muita kasveihin tai viljelyyn vaikuttavia modeja.
+
+Jos huomaat modissa virheen, kuvaile se tarkasti kommentissa tai tee virheilmoitus GitHubissa.
+
+[hr][/hr]
+
+[i]Tämä käännös on tehty tekoälyn avulla. Jos huomaat käännösvirheen, jätä kommentti tai [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]tee virheilmoitus GitHubissa[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub-tietovarasto[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

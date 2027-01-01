@@ -1,10 +1,10 @@
 Sandbox_DE = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Schutzmodus",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Deaktiviert. 2 = Erste Erntephase. 3 = Letzte Erntephase (Samen). Eine längere erste Phase kann die Samenbildung verzögern.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Deaktiviert. 2 = Erste Erntephase. 3 = Letzte Erntephase (Samen, Standard). Bleibt die Pflanze dauerhaft in der ersten Erntephase, bildet sie möglicherweise nie Samen.",
     Sandbox_RotCanWait_Mode_option1 = "Deaktiviert",
     Sandbox_RotCanWait_Mode_option2 = "Erste Erntephase",
     Sandbox_RotCanWait_Mode_option3 = "Letzte Erntephase (Samen)",
     Sandbox_RotCanWait_Days = "Mindestdauer (Tage)",
-    Sandbox_RotCanWait_Days_tooltip = "Bei 0 bleibt die Pflanze dauerhaft in dieser Phase. Eine längere natürliche Dauer bleibt erhalten.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = unbegrenzt. 1–365 = Mindestdauer in Spieltagen. Beim Wechsel von 0 auf eine Tageszahl beginnt die Frist bei der nächsten Prüfung der Pflanze. Wäre die verkürzte Frist bereits abgelaufen, bleiben noch 24 Spielstunden für die Ernte.",
 }

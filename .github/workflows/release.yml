@@ -19,6 +19,14 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: ${{ github.ref_type == 'tag' && '0' || '1' }}
+      - name: Require the tagged commit to be on main
+        if: github.ref_type == 'tag'
+        run: |
+          if ! git merge-base --is-ancestor HEAD refs/remotes/origin/main; then
+            echo "::error::Release blocked. The tagged commit must be in the history of origin/main."
+            exit 1
+          fi
       - name: Validate files and build the local installation package
         run: |
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then
@@ -34,6 +42,7 @@ jobs:
           retention-days: 14
 
   compatibility:
+    needs: build
     if: github.event_name == 'push' && github.ref_type == 'tag' && github.ref_name != 'v1.0.0'
     uses: ./.github/workflows/compatibility.yml
     permissions:
