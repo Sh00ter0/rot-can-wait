@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] se hodí, pokud si upravujete rychlost růstu plodin. Můžete prodloužit vybranou fázi sklizně nebo růst úplně zastavit, než rostlina vytvoří semena nebo shnije.
+
+[h3]Příklad — Mrkev[/h3]
+[list]
+[*]Sazenice (fáze 1–2)
+[*]Mladá (fáze 3–4)
+[*]Téměř připraveno ke sklizni (fáze 5)
+[*][b]Připraveno ke sklizni (fáze 6)[/b]
+[*][b]Kvetoucí (fáze 7)[/b]
+[/list]
+
+V tomto příkladu můžete růst pozdržet nebo zastavit ve fázi [b]6[/b] nebo [b]7[/b].
+
+[hr][/hr]
+
+[h3]Nastavení sandboxu[/h3]
+[table]
+[tr][th]Nastavení[/th][th]Dostupné možnosti[/th][/tr]
+[tr][td]Režim ochrany[/td][td][b]Vypnuto[/b] — vypne mod
+[b]První fáze sklizně[/b] — zastaví nebo pozdrží růst ve fázi 6
+[b]Poslední fáze sklizně (semena)[/b] — zastaví nebo pozdrží růst ve fázi 7[/td][/tr]
+[tr][td]Minimální doba (dny)[/td][td][b]0[/b] — zastaví růst na neurčito
+[b]1–365[/b] — minimální počet herních dnů v této fázi[/td][/tr]
+[/table]
+
+[h3]Nastavení hry více hráčů[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Nastavení[/th][th]Dostupné možnosti[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — vypne mod
+[b]2[/b] — zastaví nebo pozdrží růst ve fázi 6
+[b]3[/b] — zastaví nebo pozdrží růst ve fázi 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — zastaví růst na neurčito
+[b]1–365[/b] — minimální počet herních dnů v této fázi[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Odinstalace modu[/h3]
+Přímým odebráním modu se nezmění uložený čas přechodu do další fáze. Přiložený odinstalační modul ho u sledovaných rostlin vypočítá znovu podle aktuální rychlosti růstu, a to i v nenačtených oblastech.
+
+[olist]
+[*]Skliďte, co si chcete nechat, a zálohujte svět. Pokud ochranu předem vypnete, můžete přijít o potřebná data.
+[*]Ukončete hru nebo zastavte server. V seznamu aktivních modů nahraďte [b]RotCanWait[/b] modulem [b]RotCanWait_Uninstaller[/b]. Ponechte ID Workshopu [b]3866045788[/b]. Nikdy nezapínejte oba moduly současně.
+[*]Spusťte svět a zkontrolujte konzoli nebo protokol.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] nebo [b]Cleanup already completed[/b] — uložte svět, ukončete hru nebo zastavte server a odeberte [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — nechte [b]RotCanWait_Uninstaller[/b] zapnutý, vyřešte ohlášené problémy a znovu spusťte svět. Již obnovené plodiny se přeskočí.
+[/list]
+
+Kompatibilitu s jinými zemědělskými mody nemohu zaručit. Doporučuji tento mod načítat před ostatními mody, které mění plodiny nebo zemědělství.
+
+Pokud v modu najdete chybu, podrobně ji popište v komentáři nebo ji nahlaste na GitHubu.
+
+[hr][/hr]
+
+[i]Tento překlad byl vytvořen pomocí umělé inteligence. Pokud v něm najdete chybu, napište komentář nebo [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]nahlaste chybu na GitHubu[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]Repozitář na GitHubu[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

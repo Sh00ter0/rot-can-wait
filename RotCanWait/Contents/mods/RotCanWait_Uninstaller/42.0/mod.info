@@ -1,0 +1,8 @@
+name=Rot Can Wait - Uninstaller
+id=RotCanWait_Uninstaller
+author=Shooter
+modversion=1.1.0
+versionMin=42.0.0
+category=features
+incompatible=RotCanWait
+description=One-time cleanup for an existing world. Back up your save and disable Rot Can Wait first. Check the console for completion, save the world and remove this module.

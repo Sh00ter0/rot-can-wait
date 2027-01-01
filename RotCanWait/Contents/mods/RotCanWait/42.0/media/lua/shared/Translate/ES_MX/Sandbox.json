@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "Modo de protección",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = Desactivado. 2 = Primera etapa de cosecha. 3 = Última etapa de cosecha (semillas). Alargar la primera puede retrasar la producción de semillas.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Desactivado. 2 = Primera etapa de cosecha. 3 = Última etapa de cosecha (semillas, por defecto). Si se mantiene la primera etapa indefinidamente, es posible que la planta nunca produzca semillas.",
     "Sandbox_RotCanWait_Mode_option1": "Desactivado",
     "Sandbox_RotCanWait_Mode_option2": "Primera etapa de cosecha",
     "Sandbox_RotCanWait_Mode_option3": "Última etapa de cosecha (semillas)",
     "Sandbox_RotCanWait_Days": "Duración mínima (días)",
-    "Sandbox_RotCanWait_Days_tooltip": "Con 0, la etapa se mantiene indefinidamente. Se respeta la duración natural si es mayor."
+    "Sandbox_RotCanWait_Days_tooltip": "0 = sin límite. 1–365 = mínimo de días de juego. Al pasar de 0 a un número de días, el plazo comienza en la siguiente revisión. Si al acortarlo el nuevo plazo ya ha vencido, quedan 24 horas de juego para cosechar."
 }

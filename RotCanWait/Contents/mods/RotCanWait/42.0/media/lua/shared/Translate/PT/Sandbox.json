@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "Modo de proteção",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = Desativado. 2 = Primeira fase de colheita. 3 = Última fase de colheita (sementes). Prolongar a primeira pode atrasar a produção de sementes.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Desativado. 2 = Primeira fase de colheita. 3 = Última fase de colheita (sementes, predefinição). Se a planta ficar na primeira fase de colheita por tempo indeterminado, poderá nunca produzir sementes.",
     "Sandbox_RotCanWait_Mode_option1": "Desativado",
     "Sandbox_RotCanWait_Mode_option2": "Primeira fase de colheita",
     "Sandbox_RotCanWait_Mode_option3": "Última fase de colheita (sementes)",
     "Sandbox_RotCanWait_Days": "Duração mínima (dias)",
-    "Sandbox_RotCanWait_Days_tooltip": "Com 0, a planta permanece nesta fase indefinidamente. A duração natural é mantida se for superior."
+    "Sandbox_RotCanWait_Days_tooltip": "0 = sem limite. 1–365 = duração mínima em dias de jogo. Ao alterar o valor de 0 para um número de dias, a contagem começa na próxima verificação da planta. Se o prazo reduzido já tiver terminado, restam mais 24 horas de jogo para a colheita."
 }

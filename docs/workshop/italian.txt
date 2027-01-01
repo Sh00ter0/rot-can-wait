@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] è pensato per chi personalizza la velocità di crescita delle colture. Puoi prolungare una fase di raccolta o fermare la crescita prima che la pianta produca semi o marcisca.
+
+[h3]Esempio — Carote[/h3]
+[list]
+[*]Germoglio (fase 1–2)
+[*]Giovane (fase 3–4)
+[*]Quasi pronta alla raccolta (fase 5)
+[*][b]Pronta alla raccolta (fase 6)[/b]
+[*][b]In fiore (fase 7)[/b]
+[/list]
+
+In questo esempio puoi rallentare o fermare la crescita nella fase [b]6[/b] o [b]7[/b].
+
+[hr][/hr]
+
+[h3]Opzioni Sandbox[/h3]
+[table]
+[tr][th]Impostazione[/th][th]Opzioni disponibili[/th][/tr]
+[tr][td]Modalità di protezione[/td][td][b]Disattivata[/b] — disattiva la mod
+[b]Prima fase di raccolta[/b] — ferma o rallenta la crescita nella fase 6
+[b]Ultima fase di raccolta (semi)[/b] — ferma o rallenta la crescita nella fase 7[/td][/tr]
+[tr][td]Durata minima (giorni)[/td][td][b]0[/b] — ferma la crescita a tempo indeterminato
+[b]1–365[/b] — numero minimo di giorni di gioco in questa fase[/td][/tr]
+[/table]
+
+[h3]Opzioni multigiocatore[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Impostazione[/th][th]Opzioni disponibili[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — disattiva la mod
+[b]2[/b] — ferma o rallenta la crescita nella fase 6
+[b]3[/b] — ferma o rallenta la crescita nella fase 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — ferma la crescita a tempo indeterminato
+[b]1–365[/b] — numero minimo di giorni di gioco in questa fase[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Disinstallazione[/h3]
+Se rimuovi direttamente la mod, ogni pianta conserva la scadenza salvata per la fase successiva. Il modulo di disinstallazione incluso ricalcola i tempi delle colture registrate in base alla velocità attuale, anche nelle zone non caricate.
+
+[olist]
+[*]Raccogli ciò che vuoi conservare e fai una copia di sicurezza del mondo. Disattivare prima la protezione può cancellare i dati necessari.
+[*]Chiudi il gioco o arresta il server. Sostituisci [b]RotCanWait[/b] con [b]RotCanWait_Uninstaller[/b] tra le mod attive. Mantieni l’ID del Workshop [b]3866045788[/b]. Non attivare mai entrambi i moduli insieme.
+[*]Avvia il mondo e controlla la console o il registro.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] o [b]Cleanup already completed[/b] — salva il mondo, termina la sessione e rimuovi [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — lascia attivo [b]RotCanWait_Uninstaller[/b], risolvi i problemi segnalati e riavvia il mondo. Le colture già ripristinate verranno ignorate.
+[/list]
+
+Non posso garantire la compatibilità con altre mod agricole. Consiglio di caricare questa mod prima delle altre mod che modificano le colture o l’agricoltura.
+
+Se trovi un bug nella mod, descrivilo in dettaglio in un commento o apri una segnalazione su GitHub.
+
+[hr][/hr]
+
+[i]Questa traduzione è stata generata con l’intelligenza artificiale. Se noti un errore di traduzione, lascia un commento o [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]apri una segnalazione su GitHub[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]Repository GitHub[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

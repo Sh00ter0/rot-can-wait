@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "보호 모드",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = 사용 안 함. 2 = 첫 수확 단계. 3 = 마지막 수확 단계 (씨앗). 첫 단계를 연장하면 씨앗이 늦게 생길 수 있습니다.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = 사용 안 함. 2 = 첫 수확 단계. 3 = 마지막 수확 단계 (씨앗, 기본값). 첫 수확 단계를 무기한 유지하면 씨앗이 생기지 않을 수 있습니다.",
     "Sandbox_RotCanWait_Mode_option1": "사용 안 함",
     "Sandbox_RotCanWait_Mode_option2": "첫 수확 단계",
     "Sandbox_RotCanWait_Mode_option3": "마지막 수확 단계 (씨앗)",
     "Sandbox_RotCanWait_Days": "최소 기간(일)",
-    "Sandbox_RotCanWait_Days_tooltip": "0으로 설정하면 이 단계가 무기한 유지됩니다. 원래 기간이 더 길면 그대로 유지됩니다."
+    "Sandbox_RotCanWait_Days_tooltip": "0은 무기한 보호를 뜻하며, 1–365는 게임 내 일수로 지정하는 최소 보호 기간입니다. 0에서 일수로 변경하면 다음 작물 확인 시점부터 기간을 계산합니다. 단축한 기간이 이미 지났다면 게임 내 시간으로 24시간 동안 더 수확할 수 있습니다."
 }

@@ -1,7 +1,7 @@
 name=Rot Can Wait - Configurable Harvest Window
 id=RotCanWait
 author=Shooter
-modversion=1.0.0
+modversion=1.1.0
 versionMin=42.0.0
 category=features
 icon=icon.png

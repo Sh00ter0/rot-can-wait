@@ -1,10 +1,10 @@
 Sandbox_FR = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Mode de protection",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Désactivé. 2 = Première phase de récolte. 3 = Dernière phase de récolte (graines). Prolonger la première peut retarder la production de graines.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Désactivé. 2 = Première phase de récolte. 3 = Dernière phase de récolte (graines, par défaut). Si la plante reste indéfiniment à la première phase de récolte, elle risque de ne jamais produire de graines.",
     Sandbox_RotCanWait_Mode_option1 = "Désactivé",
     Sandbox_RotCanWait_Mode_option2 = "Première phase de récolte",
     Sandbox_RotCanWait_Mode_option3 = "Dernière phase de récolte (graines)",
     Sandbox_RotCanWait_Days = "Durée minimale (jours)",
-    Sandbox_RotCanWait_Days_tooltip = "Avec 0, la plante reste indéfiniment à ce stade. Si la durée naturelle est plus longue, elle est conservée.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = durée illimitée. 1–365 = durée minimale en jours de jeu. Si vous remplacez 0 par un nombre de jours, le délai commence au prochain contrôle de la plante. Si le délai raccourci est déjà écoulé, vous avez encore 24 heures de jeu pour récolter.",
 }

@@ -10,6 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 MOD = ROOT / "RotCanWait/Contents/mods/RotCanWait"
 BUILD = MOD / "42.0"
+CLEANUP = MOD.parent / "RotCanWait_Uninstaller"
 OUT = ROOT / "dist"
 NUMBER = r"(?:0|[1-9][0-9]*)"
 VERSION = rf"{NUMBER}\.{NUMBER}\.{NUMBER}(?:-(?:alpha|beta|rc)\.{NUMBER})?"
@@ -52,6 +53,11 @@ def validate():
         legacy = read(folder / f"Sandbox_{folder.name}.txt")
         keys = set(re.findall(r"^\s*(Sandbox_\w+)\s*=", legacy, re.M))
         require(keys == expected | {f"Sandbox_{folder.name}"}, f"Check legacy translations in {folder.name}")
+    extra = CLEANUP / "42.0"
+    metadata = read(extra / "mod.info").splitlines()
+    for field in ("id=RotCanWait_Uninstaller", "incompatible=RotCanWait", "modversion=" + versions[0]):
+        require(field in metadata, "Check uninstaller metadata: " + field)
+    require(read(extra / "media/lua/server/RotCanWaitUninstaller.lua").strip(), "Missing cleanup code")
     return versions[0]
 
 
@@ -82,12 +88,13 @@ def build(tag):
     require("{VERSION}" in template, "Missing installation version placeholder")
     instructions = template.replace("{VERSION}", version).replace("\n", "\r\n")
     files = {"Installation-RotCanWait.txt": instructions.encode(),
-             "LICENSE.txt": (ROOT / "LICENSE").read_bytes(),
-             "RotCanWait/common/": b""}  # Git omits empty directories.
-    for path in sorted(MOD.rglob("*")):
-        require(not path.is_symlink(), f"Unexpected symlink: {path}")
-        if path.is_file():
-            files[path.relative_to(MOD.parent).as_posix()] = path.read_bytes()
+             "LICENSE.txt": (ROOT / "LICENSE").read_bytes()}
+    for module in (MOD, CLEANUP):
+        files[module.name + "/common/"] = b""
+        for path in sorted(module.rglob("*")):
+            require(not path.is_symlink(), f"Unexpected symlink: {path}")
+            if path.is_file():
+                files[path.relative_to(MOD.parent).as_posix()] = path.read_bytes()
     OUT.mkdir(exist_ok=True)
     package = OUT / f"RotCanWait-{version}-Local.zip"
     with ZipFile(package, "w") as archive:

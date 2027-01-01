@@ -1,10 +1,10 @@
 Sandbox_RO = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Mod de protecție",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Dezactivat. 2 = Prima etapă de recoltare. 3 = Ultima etapă de recoltare (semințe). Prelungirea primei etape poate întârzia formarea semințelor.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Dezactivat. 2 = Prima etapă de recoltare. 3 = Ultima etapă de recoltare (semințe, implicit). Dacă planta rămâne pe termen nelimitat în prima etapă de recoltare, este posibil să nu mai producă semințe.",
     Sandbox_RotCanWait_Mode_option1 = "Dezactivat",
     Sandbox_RotCanWait_Mode_option2 = "Prima etapă de recoltare",
     Sandbox_RotCanWait_Mode_option3 = "Ultima etapă de recoltare (semințe)",
     Sandbox_RotCanWait_Days = "Durată minimă (zile)",
-    Sandbox_RotCanWait_Days_tooltip = "Valoarea 0 menține planta în această etapă pe termen nelimitat. Durata naturală se păstrează dacă este mai lungă.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = durată nelimitată. 1–365 = durata minimă în zile de joc. Dacă înlocuiești valoarea 0 cu un număr de zile, perioada începe la următoarea verificare a plantei. Dacă perioada scurtată a expirat deja, mai ai 24 de ore de joc pentru recoltare.",
 }

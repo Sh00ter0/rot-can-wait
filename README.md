@@ -70,6 +70,15 @@ For fast-growing crops that wait for you with seeds ready, use `ProtectionMode =
 
 ## Removing the mod
 
+1. Back up the world. Start with **Rot Can Wait** enabled until you are ready to switch. Setting protection to Disabled first can discard the records needed for cleanup.
+2. Stop the game or server. Replace `RotCanWait` with `RotCanWait_Uninstaller` in the active mods for this save. Keep Workshop ID `3866045788`. Never enable both modules together.
+3. Start the world. Check the console or log for `[RotCanWait Uninstaller]`. After **Cleanup completed**, save the world, stop it and remove the uninstaller. Remove the Workshop entry if no longer needed. **Cleanup already completed** means no timers were changed on this startup.
+4. If the log says **Incomplete**, keep the module enabled and investigate the pending records before restarting. An unresolved plot may need its original crop mod or a backup. Successful plots are not processed again.
+
+The uninstaller looks up only tracked coordinates in the global farming system, including unloaded plots. It schedules a fresh interval using current growth settings without advancing the crop. At high farming speeds, crops can rot within one in-game hour. It skips obsolete records and leaves unrelated plots alone. It does not repair missing world data. A small completion flag remains in the save. Reinstalling the main mod can create new records for a future cleanup.
+
+### Direct removal without cleanup
+
 **Removing the mod leaves each crop's last saved next-stage timer in place.** A timed hold may therefore outlast the mod. An indefinite hold works by moving the deadline forward at each check. Once the mod is gone, a crop past its natural deadline may advance or rot within about one in-game hour.
 
 Harvest any crops you want to keep before removing the mod. To reset an existing plot afterward, remove the plant and replant it. You can also use admin tools or `-debug` mode to force the next stage. Advancing a crop past its final stage will rot it.

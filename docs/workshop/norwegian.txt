@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] er laget for deg som endrer veksthastigheten til avlingene. Du kan forlenge en innhøstingsfase eller stoppe veksten helt før planten danner frø eller råtner.
+
+[h3]Eksempel — Gulrøtter[/h3]
+[list]
+[*]Frøplante (fase 1–2)
+[*]Ung (fase 3–4)
+[*]Nesten klar for innhøsting (fase 5)
+[*][b]Klar til å høstes inn (fase 6)[/b]
+[*][b]Blomstrende (fase 7)[/b]
+[/list]
+
+I dette eksemplet kan du forsinke eller stoppe veksten i fase [b]6[/b] eller [b]7[/b].
+
+[hr][/hr]
+
+[h3]Sandkasseinnstillinger[/h3]
+[table]
+[tr][th]Innstilling[/th][th]Tilgjengelige valg[/th][/tr]
+[tr][td]Beskyttelsesmodus[/td][td][b]Deaktivert[/b] — deaktiverer modden
+[b]Første innhøstingsfase[/b] — stopper eller forsinker veksten i fase 6
+[b]Siste innhøstingsfase (frø)[/b] — stopper eller forsinker veksten i fase 7[/td][/tr]
+[tr][td]Minste varighet (dager)[/td][td][b]0[/b] — stopper veksten på ubestemt tid
+[b]1–365[/b] — minste antall dager i spillet i denne fasen[/td][/tr]
+[/table]
+
+[h3]Flerspillerinnstillinger[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Innstilling[/th][th]Tilgjengelige valg[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — deaktiverer modden
+[b]2[/b] — stopper eller forsinker veksten i fase 6
+[b]3[/b] — stopper eller forsinker veksten i fase 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — stopper veksten på ubestemt tid
+[b]1–365[/b] — minste antall dager i spillet i denne fasen[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Avinstallering[/h3]
+Hvis du fjerner modden direkte, beholder hver plante det lagrede tidspunktet for neste fase. Den medfølgende avinstalleringsmodulen beregner et nytt tidspunkt for registrerte planter ut fra gjeldende veksthastighet, også i områder som ikke er lastet inn.
+
+[olist]
+[*]Høst det du vil beholde, og ta en sikkerhetskopi av verdenen. Slår du av beskyttelsen på forhånd, kan nødvendige data gå tapt.
+[*]Lukk spillet eller stopp serveren. Erstatt [b]RotCanWait[/b] med [b]RotCanWait_Uninstaller[/b] i listen over aktive modder. Behold Workshop-ID [b]3866045788[/b]. Aktiver aldri begge modulene samtidig.
+[*]Start verdenen og sjekk konsollen eller loggen.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] eller [b]Cleanup already completed[/b] — lagre verdenen, avslutt økten og fjern [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — la [b]RotCanWait_Uninstaller[/b] være aktiv, løs de meldte problemene og start verdenen på nytt. Planter som allerede er gjenopprettet, hoppes over.
+[/list]
+
+Jeg kan ikke garantere kompatibilitet med andre landbruksmodder. Jeg anbefaler å laste inn denne modden før andre modder som endrer avlinger eller landbruk.
+
+Hvis du finner en feil i modden, kan du beskrive den i detalj i en kommentar eller opprette en sak på GitHub.
+
+[hr][/hr]
+
+[i]Denne oversettelsen er laget med kunstig intelligens. Hvis du oppdager en oversettelsesfeil, kan du legge igjen en kommentar eller [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]opprette en sak på GitHub[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub-prosjekt[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

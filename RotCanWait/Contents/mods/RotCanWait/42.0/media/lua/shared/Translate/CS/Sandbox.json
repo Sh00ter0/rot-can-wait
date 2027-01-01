@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "Režim ochrany",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = Vypnuto. 2 = První fáze sklizně. 3 = Poslední fáze sklizně (semena). Prodloužení první fáze může oddálit tvorbu semen.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Vypnuto. 2 = První fáze sklizně. 3 = Poslední fáze sklizně (semena, výchozí). Pokud rostlina zůstane v první fázi sklizně trvale, nemusí se na ní nikdy vytvořit semena.",
     "Sandbox_RotCanWait_Mode_option1": "Vypnuto",
     "Sandbox_RotCanWait_Mode_option2": "První fáze sklizně",
     "Sandbox_RotCanWait_Mode_option3": "Poslední fáze sklizně (semena)",
     "Sandbox_RotCanWait_Days": "Minimální doba (dny)",
-    "Sandbox_RotCanWait_Days_tooltip": "Při hodnotě 0 zůstane rostlina v této fázi trvale. Delší přirozená doba se nezkracuje."
+    "Sandbox_RotCanWait_Days_tooltip": "0 = bez omezení. 1–365 = minimální počet herních dnů. Po změně z 0 se doba ochrany počítá od příští kontroly rostliny. Pokud by po zkrácení už ochrana vypršela, zbývá na sklizeň ještě 24 herních hodin."
 }

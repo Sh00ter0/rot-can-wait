@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] is bedoeld voor wie de groeisnelheid van gewassen aanpast. Je kunt een oogstfase verlengen of de groei helemaal stilzetten voordat de plant zaden vormt of wegrot.
+
+[h3]Voorbeeld — Wortels[/h3]
+[list]
+[*]Kiemplant (fase 1–2)
+[*]Jong (fase 3–4)
+[*]Bijna klaar om te oogsten (fase 5)
+[*][b]Klaar om te oogsten (fase 6)[/b]
+[*][b]In de bloei (fase 7)[/b]
+[/list]
+
+In dit voorbeeld kun je de groei in fase [b]6[/b] of [b]7[/b] vertragen of stilzetten.
+
+[hr][/hr]
+
+[h3]Sandboxinstellingen[/h3]
+[table]
+[tr][th]Instelling[/th][th]Beschikbare opties[/th][/tr]
+[tr][td]Beschermingsmodus[/td][td][b]Uitgeschakeld[/b] — schakelt de mod uit
+[b]Eerste oogstfase[/b] — stopt of vertraagt de groei in fase 6
+[b]Laatste oogstfase (zaden)[/b] — stopt of vertraagt de groei in fase 7[/td][/tr]
+[tr][td]Minimale duur (dagen)[/td][td][b]0[/b] — stopt de groei voor onbepaalde tijd
+[b]1–365[/b] — minimaal aantal speldagen in deze fase[/td][/tr]
+[/table]
+
+[h3]Multiplayerinstellingen[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Instelling[/th][th]Beschikbare opties[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — schakelt de mod uit
+[b]2[/b] — stopt of vertraagt de groei in fase 6
+[b]3[/b] — stopt of vertraagt de groei in fase 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — stopt de groei voor onbepaalde tijd
+[b]1–365[/b] — minimaal aantal speldagen in deze fase[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]De mod verwijderen[/h3]
+Als je de mod direct verwijdert, behoudt elke plant het opgeslagen tijdstip voor de volgende fase. De meegeleverde verwijdermodule berekent dit opnieuw voor bijgehouden planten op basis van de huidige groeisnelheid, ook in gebieden die niet zijn geladen.
+
+[olist]
+[*]Oogst wat je wilt houden en maak een back-up van de wereld. Als je de bescherming vooraf uitschakelt, kunnen de benodigde gegevens verloren gaan.
+[*]Sluit het spel of stop de server. Vervang [b]RotCanWait[/b] door [b]RotCanWait_Uninstaller[/b] in de lijst met actieve mods. Behoud Workshop-ID [b]3866045788[/b]. Activeer nooit beide modules tegelijk.
+[*]Start de wereld en bekijk de console of het logboek.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] of [b]Cleanup already completed[/b] — sla de wereld op, sluit de sessie en verwijder [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — laat [b]RotCanWait_Uninstaller[/b] actief, los de gemelde problemen op en herstart de wereld. Al herstelde planten worden overgeslagen.
+[/list]
+
+Ik kan de compatibiliteit met andere landbouwmods niet garanderen. Laad deze mod bij voorkeur vóór andere mods die gewassen of landbouw veranderen.
+
+Vind je een fout in de mod? Beschrijf die dan in detail in een reactie of maak een issue aan op GitHub.
+
+[hr][/hr]
+
+[i]Deze vertaling is gemaakt met behulp van kunstmatige intelligentie. Zie je een vertaalfout? Laat dan een reactie achter of [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]maak een issue aan op GitHub[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub-repository[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

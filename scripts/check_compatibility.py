@@ -49,6 +49,25 @@ def run_tests(folder, report):
     execute(TESTS / "runtime.lua")
     for name in SOURCES:
         execute(folder / (name + ".lua"))
+    # Exercise the uninstaller in a separate world before loading the main mod.
+    lua.execute("""
+        function TestEvent()
+            local event = {}
+            event.Add = function(fn) event.callback = fn end
+            return event
+        end
+        Events.OnGameStart, Events.OnServerStarted = TestEvent(), TestEvent()
+    """)
+    execute(MOD.parents[1] / "RotCanWait_Uninstaller/42.0/media/lua/server/RotCanWaitUninstaller.lua")
+    execute(TESTS / "uninstaller.lua")
+    count = lua.globals().testCleanup()
+    report.append(f"Uninstaller checks: {count} passed.")
+
+    lua = LuaRuntime(register_eval=False, register_builtins=False, unpack_returned_tuples=True)
+    lua.execute("os=nil; io=nil; debug=nil; package=nil; python=nil; loadfile=nil; dofile=nil; print=function() end")
+    execute(TESTS / "runtime.lua")
+    for name in SOURCES:
+        execute(folder / (name + ".lua"))
     execute(MOD / "media/lua/server/RotCanWait.lua")
     execute(TESTS / "crops.lua")
     g = lua.globals()

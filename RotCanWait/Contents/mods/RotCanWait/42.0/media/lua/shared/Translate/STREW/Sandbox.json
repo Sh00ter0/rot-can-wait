@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "Strewberrie Strewberrie",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = Strewberrie. 2 = 1 Strewberrie. 3 = 2 Strewberrie (Strewberrie). Strewberrie Strewberrie Strewberrie.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Strewberrie. 2 = 1 Strewberrie. 3 = 2 Strewberrie (Strewberrie, Strewberrie). Strewberrie Strewberrie Strewberrie.",
     "Sandbox_RotCanWait_Mode_option1": "Strewberrie",
     "Sandbox_RotCanWait_Mode_option2": "1 Strewberrie",
     "Sandbox_RotCanWait_Mode_option3": "2 Strewberrie (Strewberrie)",
     "Sandbox_RotCanWait_Days": "Strewberrie (Strewberrie)",
-    "Sandbox_RotCanWait_Days_tooltip": "0 Strewberrie Strewberrie."
+    "Sandbox_RotCanWait_Days_tooltip": "0 = Strewberrie. 1–365 = Strewberrie Strewberrie. 0 Strewberrie Strewberrie. 24 Strewberrie Strewberrie."
 }

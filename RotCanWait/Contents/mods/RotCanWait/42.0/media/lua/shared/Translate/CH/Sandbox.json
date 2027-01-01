@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "保護模式",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = 停用. 2 = 首次可採收階段. 3 = 最後採收階段（有種子）. 選擇要延長的採收階段。延長第一階段可能會延後結籽。",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = 停用。2 = 首次可採收階段。3 = 最後採收階段（有種子、預設）。若無限期停留在首次可採收階段，作物可能一直無法結籽。",
     "Sandbox_RotCanWait_Mode_option1": "停用",
     "Sandbox_RotCanWait_Mode_option2": "首次可採收階段",
     "Sandbox_RotCanWait_Mode_option3": "最後採收階段（有種子）",
     "Sandbox_RotCanWait_Days": "最短持續時間（天）",
-    "Sandbox_RotCanWait_Days_tooltip": "設為 0 時，作物會永久停留在此階段。若自然持續時間較長，則保留原有時間。"
+    "Sandbox_RotCanWait_Days_tooltip": "0 表示無限期保護。1–365 表示最短保護天數（遊戲內）。從 0 改為指定天數後，會從下次檢查作物時開始計時。若縮短後的期限已過，仍有 24 個遊戲小時可供採收。"
 }

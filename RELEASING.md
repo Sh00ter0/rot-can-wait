@@ -4,7 +4,7 @@ A push to main, a pull request targeting main or a manual run of **Build and rel
 
 ## Prepare a release
 
-1. Set `modversion` in `RotCanWait/Contents/mods/RotCanWait/42.0/mod.info` to the new version without the leading `v`. Keep the mod ID and Workshop ID unchanged.
+1. Set `modversion` in `RotCanWait/Contents/mods/RotCanWait/42.0/mod.info` to the new version without the leading `v`. Set the same version in `RotCanWait/Contents/mods/RotCanWait_Uninstaller/42.0/mod.info`. Keep both mod IDs and the Workshop ID unchanged.
 2. Move the relevant changes from `[Unreleased]` in `CHANGELOG.md` into a dated section. Use the actual release date. Keep the installation template's `{VERSION}` placeholder.
 3. Run the package check from the repository root with Python 3.10 or later. No third-party Python packages are required.
 
@@ -27,6 +27,8 @@ python scripts/build_release.py --tag v1.0.1
 Inspect the ZIP, SHA-256 file and release notes in `dist/`. Test the package in the game before tagging.
 
 ## Publish
+
+Changing modversion on main only builds a preview. A pushed release tag must point to a commit in the history of origin/main. Earlier commits on main are eligible. A tag on an unmerged feature commit fails before packaging, compatibility checks or publication. After a squash or rebase, tag the resulting commit on main. Tags run the workflow stored at the tagged revision, so this check only applies to revisions containing it.
 
 Merge the changes into main and wait for the build to pass. From a clean checkout of the tested commit, confirm the version and run:
 

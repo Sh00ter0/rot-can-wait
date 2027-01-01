@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] 适用于自定义作物生长速度的存档。你可以延长选定的收获阶段，也可以让作物一直停留在该阶段，暂不结籽或腐烂。
+
+[h3]示例 — 胡萝卜[/h3]
+[list]
+[*]发芽 (第1–2阶段)
+[*]幼苗 (第3–4阶段)
+[*]即将收获 (第5阶段)
+[*][b]丰收 (第6阶段)[/b]
+[*][b]开花 (第7阶段)[/b]
+[/list]
+
+在这个例子中，你可以让作物在第 [b]6[/b] 或第 [b]7[/b] 阶段放慢或停止生长。
+
+[hr][/hr]
+
+[h3]沙盒设置[/h3]
+[table]
+[tr][th]设置名称[/th][th]可用选项[/th][/tr]
+[tr][td]保护模式[/td][td][b]禁用[/b] — 禁用此模组
+[b]首次可收获阶段[/b] — 在第 6 阶段停止或延缓生长
+[b]最后收获阶段（有种子）[/b] — 在第 7 阶段停止或延缓生长[/td][/tr]
+[tr][td]最短持续时间（天）[/td][td][b]0[/b] — 无限期停止生长
+[b]1–365[/b] — 作物停留在此阶段的最少游戏天数[/td][/tr]
+[/table]
+
+[h3]多人游戏设置[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]设置名称[/th][th]可用选项[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — 禁用此模组
+[b]2[/b] — 在第 6 阶段停止或延缓生长
+[b]3[/b] — 在第 7 阶段停止或延缓生长[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — 无限期停止生长
+[b]1–365[/b] — 作物停留在此阶段的最少游戏天数[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]卸载模组[/h3]
+直接移除模组会保留每株作物已保存的下一阶段时间。随附的卸载模块会根据当前生长速度，为记录中的作物重新计算时间，包括未加载区域内的作物。
+
+[olist]
+[*]先收获想保留的作物并备份存档。请勿提前关闭保护，否则可能丢失卸载所需的记录。
+[*]退出游戏或停止服务器。在已启用的模组列表中将 [b]RotCanWait[/b] 替换为 [b]RotCanWait_Uninstaller[/b]。保留创意工坊 ID [b]3866045788[/b]。切勿同时启用这两个模块。
+[*]载入存档并查看控制台或日志。
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] 或 [b]Cleanup already completed[/b] — 保存存档，退出游戏或停止服务器，然后移除 [b]RotCanWait_Uninstaller[/b]。
+[*][b]Incomplete[/b] — 保持 [b]RotCanWait_Uninstaller[/b] 启用，解决日志中报告的问题后重新载入存档。已恢复的作物会被跳过。
+[/list]
+
+无法保证与其他农业模组兼容。建议将本模组放在其他作物或农业模组之前加载。
+
+如果发现模组存在问题，请在评论中详细说明，或在 GitHub 上提交问题。
+
+[hr][/hr]
+
+[i]本译文由人工智能生成。如果发现翻译错误，欢迎留言或[url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]在 GitHub 上新建 Issue[/url]。[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub 仓库[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

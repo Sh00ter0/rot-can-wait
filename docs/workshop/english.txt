@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b] is a mod built for custom farming speed setups. Once a crop hits a stage you care about, it can delay or completely pause progression to the next one, such as rotting or switching into seed-producing mode.
+
+[h3]Example — Carrots[/h3]
+[list]
+[*]Seedling (phases 1 and 2)
+[*]Young (phases 3 and 4)
+[*]Almost Ready for Harvest (phase 5)
+[*][b]Ready to harvest (phase 6)[/b]
+[*][b]Blooming (phase 7)[/b]
+[/list]
+
+Depending on the mod's settings, you can choose whether to delay or hold growth at phase [b]6[/b] or phase [b]7[/b].
+
+[hr][/hr]
+
+[h3]Sandbox Options[/h3]
+[table]
+[tr][th]Setting name[/th][th]Available options[/th][/tr]
+[tr][td]Protection mode[/td][td][b]Disabled[/b] — disables the mod
+[b]First harvest stage[/b] — stops or delays further plant growth at phase 6
+[b]Final harvest stage (seeds)[/b] — stops or delays further plant growth at phase 7[/td][/tr]
+[tr][td]Minimum duration (days)[/td][td][b]0[/b] — stops further growth indefinitely
+[b]1–365[/b] — minimum number of in-game days the crop stays at this stage[/td][/tr]
+[/table]
+
+[h3]Multiplayer Options[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Setting name[/th][th]Available options[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — disables the mod
+[b]2[/b] — stops or delays further plant growth at phase 6
+[b]3[/b] — stops or delays further plant growth at phase 7[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — stops further growth indefinitely
+[b]1–365[/b] — minimum number of in-game days the crop stays at this stage[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Removing the mod[/h3]
+Removing the mod directly leaves each crop's saved next-stage timer in place. The included uninstaller resets tracked crops to a fresh interval at the current farming speed, even in unloaded areas.
+
+[olist]
+[*]Harvest what you want to keep and back up your world. Leave protection on until you switch. Setting it to Disabled first can erase the records needed for cleanup.
+[*]Stop the game or server. Replace [b]RotCanWait[/b] with [b]RotCanWait_Uninstaller[/b] in the active mods. Keep Workshop ID [b]3866045788[/b]. Never enable both modules together.
+[*]Start the world and check the console or log.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] or [b]Cleanup already completed[/b] — save the world, exit and remove [b]RotCanWait_Uninstaller[/b].
+[*][b]Incomplete[/b] — keep [b]RotCanWait_Uninstaller[/b] enabled, resolve the reported problems and restart. Crops already restored will be skipped.
+[/list]
+
+I can't guarantee compatibility with other mods that affect farming. To be safe, I recommend placing this mod earlier in your load order, before any other crop or farming mods.
+
+If you find a bug in the mod, please describe it in detail in a comment or open an issue on GitHub.
+
+[hr][/hr]
+
+[i]This translation was generated using artificial intelligence. If you spot a translation error, please leave a comment or open an [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]issue on GitHub[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub repository[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

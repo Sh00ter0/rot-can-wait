@@ -1,10 +1,10 @@
 Sandbox_ID = {
     Sandbox_RotCanWait = "Rot Can Wait",
     Sandbox_RotCanWait_Mode = "Mode perlindungan",
-    Sandbox_RotCanWait_Mode_tooltip = "1 = Nonaktif. 2 = Tahap panen pertama. 3 = Tahap panen terakhir (benih). Memperpanjang tahap pertama dapat menunda pembentukan benih.",
+    Sandbox_RotCanWait_Mode_tooltip = "1 = Nonaktif. 2 = Tahap panen pertama. 3 = Tahap panen terakhir (benih, bawaan). Jika tanaman terus berada di tahap panen pertama tanpa batas waktu, benih mungkin tidak akan pernah terbentuk.",
     Sandbox_RotCanWait_Mode_option1 = "Nonaktif",
     Sandbox_RotCanWait_Mode_option2 = "Tahap panen pertama",
     Sandbox_RotCanWait_Mode_option3 = "Tahap panen terakhir (benih)",
     Sandbox_RotCanWait_Days = "Durasi minimum (hari)",
-    Sandbox_RotCanWait_Days_tooltip = "Nilai 0 menahan tanaman pada tahap ini tanpa batas waktu. Durasi alami yang lebih lama tetap berlaku.",
+    Sandbox_RotCanWait_Days_tooltip = "0 = tanpa batas waktu. 1–365 = durasi minimum dalam hari permainan. Jika nilai 0 diubah menjadi jumlah hari, waktu mulai dihitung saat tanaman diperiksa berikutnya. Jika durasi yang diperpendek sudah terlewati, masih ada 24 jam dalam permainan untuk memanen.",
 }

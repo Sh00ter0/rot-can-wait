@@ -1,0 +1,69 @@
+[b]Rot Can Wait[/b], bitki büyüme hızını değiştiren oyuncular için tasarlandı. Seçtiğiniz hasat aşamasını uzatabilir veya bitki tohum vermeden ya da çürümeden önce büyümeyi tamamen durdurabilirsiniz.
+
+[h3]Örnek — Havuç[/h3]
+[list]
+[*]Fide (1–2. aşama)
+[*]Filizlenmiş (3–4. aşama)
+[*]Hasada Yakın (5. aşama)
+[*][b]Toplamaya Hazır (6. aşama)[/b]
+[*][b]Çiçeklenmiş (7. aşama)[/b]
+[/list]
+
+Bu örnekte büyümeyi [b]6[/b]. veya [b]7[/b]. aşamada geciktirebilir ya da durdurabilirsiniz.
+
+[hr][/hr]
+
+[h3]Kum havuzu ayarları[/h3]
+[table]
+[tr][th]Ayar[/th][th]Seçenekler[/th][/tr]
+[tr][td]Koruma modu[/td][td][b]Kapalı[/b] — modu devre dışı bırakır
+[b]İlk hasat aşaması[/b] — 6. aşamada büyümeyi durdurur veya geciktirir
+[b]Son hasat aşaması (tohumlar)[/b] — 7. aşamada büyümeyi durdurur veya geciktirir[/td][/tr]
+[tr][td]En kısa süre (gün)[/td][td][b]0[/b] — büyümeyi süresiz durdurur
+[b]1–365[/b] — bu aşamada geçirilecek en az oyun günü sayısı[/td][/tr]
+[/table]
+
+[h3]Çok oyunculu oyun ayarları[/h3]
+[code]
+RotCanWait = {
+    ProtectionMode = 3,
+    ProtectionDuration = 14,
+}
+[/code]
+
+[table]
+[tr][th]Ayar[/th][th]Seçenekler[/th][/tr]
+[tr][td]ProtectionMode[/td][td][b]1[/b] — modu devre dışı bırakır
+[b]2[/b] — 6. aşamada büyümeyi durdurur veya geciktirir
+[b]3[/b] — 7. aşamada büyümeyi durdurur veya geciktirir[/td][/tr]
+[tr][td]ProtectionDuration[/td][td][b]0[/b] — büyümeyi süresiz durdurur
+[b]1–365[/b] — bu aşamada geçirilecek en az oyun günü sayısı[/td][/tr]
+[/table]
+
+[hr][/hr]
+
+[h3]Modu kaldırma[/h3]
+Modu doğrudan kaldırırsanız her bitkinin sonraki aşamaya geçiş zamanı kayıtlı haliyle kalır. Paketteki kaldırma modülü, yüklenmemiş bölgeler dahil tüm kayıtlı bitkiler için bu süreyi geçerli büyüme hızına göre yeniden hesaplar.
+
+[olist]
+[*]Saklamak istediğiniz ürünleri toplayıp dünyayı yedekleyin. Korumayı önceden kapatırsanız gerekli kayıtlar silinebilir.
+[*]Oyunu kapatın veya sunucuyu durdurun. Etkin modlar listesinde [b]RotCanWait[/b] yerine [b]RotCanWait_Uninstaller[/b] kullanın. Atölye kimliği [b]3866045788[/b] olarak kalsın. İki modülü asla aynı anda etkinleştirmeyin.
+[*]Dünyayı başlatın ve konsolu veya günlük dosyasını kontrol edin.
+[/olist]
+[list]
+[*][b]Cleanup completed[/b] / [b]No tracked crops found[/b] veya [b]Cleanup already completed[/b] — dünyayı kaydedin, oturumu kapatın ve [b]RotCanWait_Uninstaller[/b] modülünü kaldırın.
+[*][b]Incomplete[/b] — [b]RotCanWait_Uninstaller[/b] etkin kalsın. Bildirilen sorunları çözüp dünyayı yeniden başlatın. Daha önce düzeltilen bitkiler atlanır.
+[/list]
+
+Diğer tarım modlarıyla uyumluluğu garanti edemem. Bu modu, bitkileri veya tarımı değiştiren diğer modlardan önce yüklemenizi öneririm.
+
+Modda bir hata bulursanız lütfen yorumlarda ayrıntılı olarak açıklayın ya da GitHub üzerinden bildirin.
+
+[hr][/hr]
+
+[i]Bu çeviri yapay zekâ ile oluşturuldu. Çeviri hatası fark ederseniz lütfen yorum bırakın veya [url=https://github.com/Sh00ter0/rot-can-wait/issues/new?template=02-translation-issue.yml]GitHub’da bir sorun kaydı açın[/url].[/i]
+
+[url=https://github.com/Sh00ter0/rot-can-wait]GitHub deposu[/url]
+Workshop ID: 3866045788
+Mod ID: RotCanWait
+Mod ID: RotCanWait_Uninstaller

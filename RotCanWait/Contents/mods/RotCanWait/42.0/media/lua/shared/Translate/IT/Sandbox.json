@@ -1,10 +1,10 @@
 {
     "Sandbox_RotCanWait": "Rot Can Wait",
     "Sandbox_RotCanWait_Mode": "Modalità di protezione",
-    "Sandbox_RotCanWait_Mode_tooltip": "1 = Disattivata. 2 = Prima fase di raccolta. 3 = Ultima fase di raccolta (semi). Prolungare la prima può ritardare la produzione di semi.",
+    "Sandbox_RotCanWait_Mode_tooltip": "1 = Disattivata. 2 = Prima fase di raccolta. 3 = Ultima fase di raccolta (semi, predefinita). Se la pianta rimane a tempo indeterminato nella prima fase di raccolta, potrebbe non produrre mai semi.",
     "Sandbox_RotCanWait_Mode_option1": "Disattivata",
     "Sandbox_RotCanWait_Mode_option2": "Prima fase di raccolta",
     "Sandbox_RotCanWait_Mode_option3": "Ultima fase di raccolta (semi)",
     "Sandbox_RotCanWait_Days": "Durata minima (giorni)",
-    "Sandbox_RotCanWait_Days_tooltip": "Con 0 la pianta resta in questa fase a tempo indeterminato. Se la durata naturale è maggiore, viene mantenuta."
+    "Sandbox_RotCanWait_Days_tooltip": "0 = durata illimitata. 1–365 = durata minima in giorni di gioco. Passando da 0 a un numero di giorni, il conteggio parte dal controllo successivo della pianta. Se il periodo ridotto è già scaduto, restano altre 24 ore di gioco per la raccolta."
 }
